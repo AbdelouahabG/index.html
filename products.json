@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Casque Bluetooth",
+    "price": "59,99 €",
+    "image": "https://via.placeholder.com/200?text=Casque"
+  },
+  {
+    "id": 2,
+    "title": "Smartphone X10",
+    "price": "299,99 €",
+    "image": "https://via.placeholder.com/200?text=Smartphone"
+  },
+  {
+    "id": 3,
+    "title": "Lampe de bureau LED",
+    "price": "24,90 €",
+    "image": "https://via.placeholder.com/200?text=Lampe"
+  }
+]

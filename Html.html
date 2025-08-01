@@ -1,0 +1,61 @@
+
+<link rel="stylesheet" href="style.css" />
+<script src="script.js"></script>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abdelouahab</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="favicon.png" type="image/png" />
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <img src="https://static.vecteezy.com/system/resources/thumbnails/022/182/261/small_2x/ag-elegant-logo-template-in-gold-color-file-free-vector.jpg" alt="Abdelouahab Logo" class="logo" />
+      <input type="text" placeholder="Rechercher des produits..." />
+      <div class="user">👤 <span id="username">Invité</span></div>
+      <div class="cart" onclick="alert('Vous avez ' + cartCount + ' article(s) dans votre panier')">
+        🛒 Panier (<span id="cart-count">0</span>)
+      </div>
+    </div>
+    <nav class="menu">
+      <div class="dropdown">
+        <button class="dropbtn">Catégories ▼</button>
+        <div class="dropdown-content">
+          <a href="#">Électronique</a>
+          <a href="#">Maison</a>
+          <a href="#">Mode</a>
+          <a href="#">Livres</a>
+        </div>
+      </div>
+      <a href="#">Offres</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <section class="carousel">
+    <div class="carousel-images">
+	    <p>Cadeau pour Abdelouahab n°1.</p>
+      <img src="https://imgs.search.brave.com/buadW0LT9jPC98xmhHtdLm7R0naW8rskKC8noqgw9Zw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9waXNj/ZXMuYmJ5c3RhdGlj/LmNvbS9pbWFnZTIv/QmVzdEJ1eV9VUy9p/bWFnZXMvcHJvZHVj/dHMvZjNkNTU4NTMt/ZTg5NC00MWIzLThk/YzItYmMzNGM2MDM4/Y2YyLmpwZzttYXhI/ZWlnaHQ9NDI3O21h/eFdpZHRoPTY0MD9m/b3JtYXQ9d2VicA" alt="Promo 1" />
+	      <p>Cadeau pour Abdelouahab n°2.</p>
+      <img src="https://imgs.search.brave.com/c9Yx3cenBwR0KypMRg8XkInxZhiiBYS7Hlu8im8e5kc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3Jvc2JpbGwuY29t/L2ltYWdlcy9ob21l/Mi5wbmc" alt="Promo 2" />
+	      <p>Cadeau pour Abdelouahab n°3.</p>
+      <img src="https://imgs.search.brave.com/gaw-BrSVZfhE5Cpj6iMxbVhBGH6Eo0SzbOqQ8mO0Aws/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9oZWxs/b3JzZS5mci9pbWFn/ZXMvcC9tZWRpYS9p/bWFnZS9wcm9kdWN0/cy9wcm9kdWN0XzEy/NjQ0MV85Yjk1YTQy/ZmRlYWI0M2YwZDNh/N2U0NmZjNDY5NGNi/MjI4OTk5N2Y0Lndl/YnA_cD1zZWFyY2hf/cHJvZHVjdF9pbWFn/ZSZ0eXBlPXByb2R1/Y3Q" alt="Promo 3" />
+    </div>
+  </section>
+
+  <main>
+    <h2></h2>
+    <div class="product-grid" id="product-grid"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Abdelouahab - Clone à but éducatif uniquement.</p>
+  </footer>
+<div id="products-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
